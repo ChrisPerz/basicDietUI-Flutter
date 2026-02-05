@@ -54,7 +54,7 @@ class HomePage extends StatelessWidget {
                   padding: EdgeInsets.all(20),
                   itemBuilder: (context, index) {
                     return Container(
-                      height: 101,
+                      height: 100,
                       decoration: BoxDecoration(
                         color: popularDiets[index].boxIsSelected ? Colors.white : Colors.transparent,
                         borderRadius: BorderRadius.circular(16),
